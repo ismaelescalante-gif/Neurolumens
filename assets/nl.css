@@ -3,8 +3,8 @@
 /* ── MENÚ ─────────────────────────────────── */
 .nav { position: sticky; top: 0; z-index: 900; background: rgba(255,255,255,.96); backdrop-filter: blur(16px); border-bottom: 1px solid #e8e0f0; font-family: 'DM Sans','Helvetica Neue',Arial,sans-serif; }
 .nav__inner { display: flex; align-items: center; justify-content: space-between; padding: 14px 56px; max-width: 1300px; margin: 0 auto; gap: 32px; }
-.nav__logo { flex-shrink: 0; display: flex; align-items: center; }
-.nav__links { display: flex; align-items: center; gap: 28px; list-style: none; flex: 1; justify-content: center; margin: 0; padding: 0; }
+.nav__logo { order: 1; flex-shrink: 0; display: flex; align-items: center; }
+.nav__links { order: 2; display: flex; align-items: center; gap: 28px; list-style: none; flex: 1; justify-content: center; margin: 0; padding: 0; }
 .nav__links > li { position: relative; }
 .nav__links a { font-size: .84rem; font-weight: 400; color: #5a4a6a; text-decoration: none; white-space: nowrap; transition: color .2s; }
 .nav__links a:hover, .nav__links a:focus-visible { color: #c4a5ce; }
@@ -16,7 +16,7 @@
 .nav__sub a:hover { background: #f2edf4; }
 .nav__sub .nav__sub-all { border-top: 1px solid #efe8f3; margin-top: 6px; padding-top: 12px; color: #9b7aaa; font-weight: 500; }
 .nav__links > li:hover > .nav__sub, .nav__links > li:focus-within > .nav__sub, .nav__links > li.is-open > .nav__sub { opacity: 1; visibility: visible; }
-.nav__cta { flex-shrink: 0; background: #c4a5ce; color: #fff; font-size: .82rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; text-decoration: none; padding: 11px 24px; border-radius: 4px; white-space: nowrap; transition: background .2s; }
+.nav__cta { order: 5; flex-shrink: 0; background: #c4a5ce; color: #fff; font-size: .82rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; text-decoration: none; padding: 11px 24px; border-radius: 4px; white-space: nowrap; transition: background .2s; }
 .nav__cta:hover { background: #b090bc; }
 .nav__toggle { display: none; background: none; border: 1px solid #e0d4e8; border-radius: 6px; padding: 8px 10px; cursor: pointer; color: #5a4a6a; }
 .nav__toggle span { display: block; width: 20px; height: 2px; background: currentColor; margin: 4px 0; }
@@ -72,8 +72,8 @@
 /* ── PÁGINAS INTERNAS ─────────────────────── */
 .pg { margin: 0; font-family: 'DM Sans','Helvetica Neue',Arial,sans-serif; color: #2d2035; background: #fff; -webkit-font-smoothing: antialiased; }
 .pg *, .pg *::before, .pg *::after { box-sizing: border-box; }
-.pg h1, .pg h2, .pg h3, .pg p, .pg ul { margin: 0; }
-.pg a { color: inherit; }
+:where(.pg) :where(h1, h2, h3, p, ul) { margin: 0; }
+:where(.pg) :where(a) { color: inherit; }
 
 .ph { position: relative; overflow: hidden; min-height: 520px; display: flex; align-items: center; }
 .ph__bg { position: absolute; inset: 0; background-size: cover; background-position: center; z-index: 0; }
