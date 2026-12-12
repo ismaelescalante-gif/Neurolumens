@@ -19,9 +19,11 @@
   <meta name="twitter:description" content="Explora nuestros servicios y conoce cómo se determina el tratamiento adecuado mediante una valoración clínica." />
   <meta name="twitter:image" content="https://res.cloudinary.com/de2t5oifa/image/upload/q_auto/f_auto/v1780865700/Logo_png_sbjrmk.png" />
   <link rel="icon" type="image/png" href="https://res.cloudinary.com/de2t5oifa/image/upload/q_auto/f_auto/v1780865700/Logo_png_sbjrmk.png" />
+  <link rel="apple-touch-icon" href="https://res.cloudinary.com/de2t5oifa/image/upload/q_auto/f_auto/v1780865700/Logo_png_sbjrmk.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/nl.css" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -46,116 +48,171 @@
   ]
 }
   </script>
-  <style>
-    * { margin:0; padding:0; box-sizing:border-box; }
-    body { font-family:'DM Sans','Helvetica Neue',Arial,sans-serif; color:#2d2238; background:#fff; line-height:1.7; }
-    .nav { position:sticky; top:0; z-index:100; background:#fff; border-bottom:1px solid #eee4f1; }
-    .nav__inner { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:16px 48px; }
-    .nav__links { display:flex; gap:20px; list-style:none; flex-wrap:wrap; }
-    .nav__links a { color:#4a3d57; text-decoration:none; font-size:13px; }
-    .nav__cta { white-space:nowrap; background:#6b4f7a; color:#fff; text-decoration:none; font-size:12px; font-weight:600; padding:10px 20px; border-radius:4px; }
-    @media (max-width:900px) { .nav__links { display:none; } .nav__inner { padding:14px 24px; } }
-    @media (max-width:480px) { .nav__cta { padding:9px 12px; font-size:.68rem; } }
-    main { max-width:760px; margin:0 auto; padding:48px 24px 80px; }
-    .breadcrumb { font-size:13px; color:#6b5a78; margin-bottom:24px; }
-    .breadcrumb a { color:#6b4f7a; }
-    .tag { display:inline-block; font-size:11px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:#6b4f7a; background:rgba(196,165,206,.2); padding:4px 12px; border-radius:20px; margin-bottom:16px; }
-    h1 { font-size:clamp(1.9rem,4vw,2.7rem); font-weight:500; line-height:1.2; margin-bottom:20px; }
-    h2 { font-size:1.35rem; font-weight:500; margin:44px 0 12px; }
-    h3 { font-size:1.05rem; font-weight:600; margin:20px 0 6px; }
-    p, li { font-size:1rem; color:#3b3046; }
-    p + p { margin-top:12px; }
-    ul { padding-left:22px; margin-top:8px; } li { margin-bottom:6px; }
-    .lead { font-size:1.12rem; color:#4a3d57; }
-    .nota { background:#f6f1f8; border-left:4px solid #c4a5ce; padding:14px 18px; margin:20px 0; border-radius:0 6px 6px 0; }
-    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; margin-top:16px; }
-    .card { border:1px solid #eee4f1; border-radius:10px; padding:20px; text-decoration:none; color:inherit; display:block; }
-    .card:hover, .card:focus { border-color:#c4a5ce; }
-    .card strong { display:block; font-size:1.05rem; margin-bottom:6px; color:#2d2238; }
-    .card span { font-size:.92rem; color:#4a3d57; }
-    details { border-bottom:1px solid #eee4f1; padding:14px 0; }
-    summary { cursor:pointer; font-weight:500; }
-    details p { margin-top:10px; }
-    a { color:#6b4f7a; }
-    a:focus-visible, summary:focus-visible { outline:2px solid #6b4f7a; outline-offset:2px; }
-    .btn { display:inline-block; background:#6b4f7a; color:#fff; text-decoration:none; font-weight:600; padding:16px 36px; border-radius:4px; margin-top:28px; }
-    .aviso { font-size:.85rem; color:#6b5a78; margin-top:20px; }
-    .meta { font-size:.85rem; color:#6b5a78; margin-top:44px; border-top:1px solid #eee4f1; padding-top:16px; }
-    footer { background:#1e1728; color:rgba(255,255,255,.75); padding:40px 24px; font-size:.9rem; }
-    footer .in { max-width:960px; margin:0 auto; display:flex; flex-wrap:wrap; gap:32px; justify-content:space-between; }
-    footer a { color:#fff; }
-    footer p { color:rgba(255,255,255,.75); font-size:.9rem; }
-  </style>
 </head>
-<body>
-  <nav class="nav" id="nav-universal">
+<body class="pg">
+  <nav class="nav" id="nav-universal" aria-label="Menú principal">
     <div class="nav__inner">
       <a href="/" class="nav__logo">
-        <img
-          src="https://res.cloudinary.com/de2t5oifa/image/upload/q_auto/f_auto/v1780865691/Nombre_png_vdojx4.png"
-          alt="NeuroLumens, ir al inicio"
-          style="height:28px; width:auto; display:block;"
-        />
+        <img src="https://res.cloudinary.com/de2t5oifa/image/upload/q_auto/f_auto/v1780865691/Nombre_png_vdojx4.png" alt="NeuroLumens, ir al inicio" style="height:28px; width:auto; display:block;" />
       </a>
-      <ul class="nav__links">
-        <li><a href="/#que-es">¿Qué es TMS?</a></li>
-        <li><a href="/servicios">Servicios</a></li>
-        <li><a href="/#condiciones">Condiciones</a></li>
+      <a class="nav__cta" href="https://wa.me/522213580031?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20TMS" target="_blank" rel="noopener">Contáctanos</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+      <ul class="nav__links" id="nav-links">
+        <li class="nav__item--sub">
+          <a class="nav__parent" href="/servicios">Servicios</a><button class="nav__caret" type="button" aria-expanded="false" aria-label="Ver servicios">▾</button>
+          <ul class="nav__sub">
+            <li><a href="/estimulacion-magnetica-transcraneal">Estimulación magnética transcraneal (TMS)</a></li>
+            <li><a href="/mapeo-cerebral">Mapeo cerebral</a></li>
+            <li><a href="/fotobiomodulacion">Fotobiomodulación</a></li>
+            <li><a href="/neurofeedback">Neurofeedback</a></li>
+            <li><a href="/pruebas-psicologicas">Pruebas psicológicas</a></li>
+            <li><a class="nav__sub-all" href="/servicios">Ver todos los servicios</a></li>
+          </ul>
+        </li>
+        <li class="nav__item--sub">
+          <a class="nav__parent" href="/condiciones">Condiciones</a><button class="nav__caret" type="button" aria-expanded="false" aria-label="Ver condiciones">▾</button>
+          <ul class="nav__sub">
+            <li><a href="/tms-depresion">TMS para depresión</a></li>
+            <li><a href="/tms-ansiedad">TMS para ansiedad</a></li>
+            <li><a href="/tms-tdah">TMS para TDAH</a></li>
+            <li><a href="/tms-autismo">TMS para autismo</a></li>
+            <li><a href="/tms-parkinson">TMS para parkinson</a></li>
+            <li><a href="/tms-migrana">TMS para migraña</a></li>
+            <li><a href="/tms-insomnio">TMS para insomnio</a></li>
+            <li><a class="nav__sub-all" href="/condiciones">Ver todas las condiciones</a></li>
+          </ul>
+        </li>
         <li><a href="/#quienes-somos">Nosotros</a></li>
-        <li><a href="/#testimonios">Testimonios</a></li>
-        <li><a href="/#faq">FAQ</a></li>
-        <li><a href="/#ubicacion">Ubicación</a></li>
         <li><a href="/nancy">Dra. Nancy</a></li>
+        <li><a href="/#testimonios">Testimonios</a></li>
         <li><a href="/blog">Blog</a></li>
+        <li><a href="/#ubicacion">Ubicación</a></li>
       </ul>
-      <a class="nav__cta" href="https://wa.me/522213580031?text=Hola%2C%20quiero%20agendar%20una%20valoraci%C3%B3n" target="_blank" rel="noopener">
-        Agendar valoración
-      </a>
     </div>
   </nav>
+
   <main id="contenido">
-    <nav class="breadcrumb" aria-label="Ruta de navegación"><a href="/">Inicio</a> › Servicios</nav>
-    <article>
-      <span class="tag">Servicios</span>
-      <h1>Servicios de neuromodulación en Puebla</h1>
-      <p class="lead">En NeuroLumens combinamos evaluación y neuromodulación no invasiva. El tratamiento adecuado para ti se define en una valoración clínica individual.</p>
+    <section class="ph">
+      <div class="ph__bg" style="background-image:url('https://res.cloudinary.com/de2t5oifa/image/upload/q_auto/f_auto/v1780865512/IMG_3117_z1xslg.heic')"></div>
+      <div class="ph__overlay"></div>
+      <div class="ph__content">
+        <nav class="crumbs" aria-label="Ruta de navegación"><a href="/">Inicio</a> › <span aria-current="page">Servicios</span></nav>
+        <span class="tag">Servicios</span>
+        <h1>Servicios de <em>neuromodulación</em></h1>
+        <p class="ph__lead">Combinamos evaluación y neuromodulación no invasiva. El tratamiento adecuado para ti se define en una valoración clínica individual.</p>
+        <div class="btns">
+          <a class="btn" href="https://wa.me/522213580031?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20TMS" target="_blank" rel="noopener">Contáctanos</a>
+          <a class="btn btn--sec" href="/condiciones">Ver condiciones</a>
+        </div>
+      </div>
+    </section>
 
-      <h2>Nuestros servicios</h2>
+    <section class="sec sec--lav">
+      <div class="sec__in">
+      <div class="sec__head"><h2 class="t2">Nuestros <em>servicios</em></h2></div>
       <div class="cards">
-        <a class="card" href="/#que-es"><strong>Estimulación magnética transcraneal (TMS)</strong><span>Pulsos magnéticos dirigidos a zonas específicas del cerebro, sin cirugía ni anestesia.</span></a>
-        <a class="card" href="/neurofeedback"><strong>Neurofeedback</strong><span>Entrenamiento para aprender a regular tu actividad cerebral con retroalimentación en tiempo real.</span></a>
-        <a class="card" href="/mapeo-cerebral"><strong>Mapeo cerebral</strong><span>Registro de la actividad eléctrica del cerebro para orientar la valoración y el tratamiento.</span></a>
-        <a class="card" href="/fotobiomodulacion"><strong>Fotobiomodulación cerebral</strong><span>Luz roja e infrarroja cercana; una alternativa a evaluar cuando no se puede usar TMS.</span></a>
+        <a class="card" href="/estimulacion-magnetica-transcraneal"><span class="card__dot"></span><div><strong>Estimulación magnética transcraneal (TMS)</strong><span>Pulsos magnéticos dirigidos a zonas específicas del cerebro, sin cirugía ni anestesia.</span><span class="card__go">Ver más</span></div></a>
+        <a class="card" href="/mapeo-cerebral"><span class="card__dot"></span><div><strong>Mapeo cerebral</strong><span>Registro de la actividad eléctrica del cerebro para orientar el tratamiento.</span><span class="card__go">Ver más</span></div></a>
+        <a class="card" href="/fotobiomodulacion"><span class="card__dot"></span><div><strong>Fotobiomodulación</strong><span>Luz roja e infrarroja cercana; alternativa a evaluar cuando no se puede usar TMS.</span><span class="card__go">Ver más</span></div></a>
+        <a class="card" href="/neurofeedback"><span class="card__dot"></span><div><strong>Neurofeedback</strong><span>Entrenamiento para aprender a regular tu actividad cerebral en tiempo real.</span><span class="card__go">Ver más</span></div></a>
+        <a class="card" href="/pruebas-psicologicas"><span class="card__dot"></span><div><strong>Pruebas psicológicas</strong><span>Evaluación con pruebas estandarizadas de atención, memoria, ánimo y personalidad.</span><span class="card__go">Ver más</span></div></a>
+      </div>
+      </div>
+    </section>
+    <section class="sec">
+      <div class="sec__in split">
+        <div class="txt">
+          <h2 class="t2">Nuestro tratamiento principal: la <em>TMS</em></h2>
+          <p>La estimulación magnética transcraneal es el centro de nuestro trabajo. Los demás servicios nos ayudan a evaluar mejor cada caso y a ofrecer alternativas cuando la TMS no es posible.</p>
+          <p style="margin-top:28px"><a class="btn" href="/estimulacion-magnetica-transcraneal">Conoce la TMS</a></p>
+        </div>
+        <div class="split__img split__img--contain"><img src="https://res.cloudinary.com/de2t5oifa/image/upload/q_auto/f_auto/v1780866549/image_uc3vyw.png" alt="Persona recibiendo una sesión de TMS" loading="lazy" /></div>
+      </div>
+    </section>
+    <section class="sec sec--lav2">
+      <div class="sec__in">
+      <div class="sec__head"><h2 class="t2">¿Cómo elegimos el <em>tratamiento</em>?</h2></div>
+      <div class="steps">
+        <div class="step"><span class="step__num">01</span><h3>Contacto</h3><p>Nos escribes o llamas para resolver dudas y agendar.</p></div>
+        <div class="step"><span class="step__num">02</span><h3>Valoración</h3><p>Revisamos tu historia, objetivos, contraindicaciones y, si se requiere, hacemos un mapeo cerebral o pruebas psicológicas.</p></div>
+        <div class="step"><span class="step__num">03</span><h3>Propuesta individual</h3><p>Te explicamos las opciones, beneficios potenciales, riesgos y alternativas.</p></div>
+        <div class="step"><span class="step__num">04</span><h3>Seguimiento</h3><p>Evaluamos tu avance y ajustamos el plan.</p></div>
+      </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2 class="t2">¿Tienes <em>dudas</em>?</h2>
+      <p>Escríbenos y te orientamos sobre la valoración inicial y las opciones que pueden ser adecuadas para ti.</p>
+      <a class="btn" href="https://wa.me/522213580031?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20TMS" target="_blank" rel="noopener">Contáctanos</a>
+      <small>Enviar un mensaje no confirma una cita. Este sitio no atiende emergencias; ante riesgo inmediato llama al 911.</small>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <img src="https://res.cloudinary.com/de2t5oifa/image/upload/q_auto/f_auto/v1780865691/Nombre_png_vdojx4.png" alt="NeuroLumens" style="height:32px; width:auto; display:block; margin-bottom:20px;" />
+        <p class="footer__desc">Centro especializado en Estimulación Magnética Transcraneal (TMS) en Puebla, México. Valoración individual y acompañamiento clínico en neuromodulación.</p>
+        <div class="footer__social">
+          <a href="https://www.instagram.com/neurolumens" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://www.facebook.com/neurolumens" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+        </div>
       </div>
 
-      <h2>¿Cómo elegimos el tratamiento?</h2>
-      <h3>1. Contacto</h3>
-      <p>Nos escribes o llamas para resolver dudas y agendar.</p>
-      <h3>2. Valoración</h3>
-      <p>Revisamos tu historia, tus objetivos, posibles contraindicaciones y, si se requiere, realizamos un mapeo cerebral.</p>
-      <h3>3. Propuesta individual</h3>
-      <p>Te explicamos las opciones, sus beneficios potenciales, riesgos y alternativas.</p>
-      <h3>4. Seguimiento</h3>
-      <p>Evaluamos tu avance y ajustamos el plan.</p>
-      <p class="nota">La valoración no garantiza que un tratamiento sea adecuado para ti; su objetivo es decidirlo juntos con información clara.</p>
-      <a class="btn" href="https://wa.me/522213580031?text=Hola%2C%20quiero%20agendar%20una%20valoraci%C3%B3n" target="_blank" rel="noopener">Agendar valoración</a>
-      <p class="aviso">Enviar un mensaje no confirma una cita. Este sitio no atiende emergencias; ante riesgo inmediato llama al 911.</p>
-      <p class="meta">Contenido informativo del equipo clínico de NeuroLumens. No sustituye una valoración individual.</p>
-    </article>
-  </main>
-  <footer>
-    <div class="in">
-      <div>
-        <p><strong style="color:#fff">NeuroLumens</strong></p>
-        <p>CentroMayor, Torre Omega<br>Calz. Zavaleta 1108, Santa Cruz Buenavista<br>72150 Puebla, Pue.</p>
+      <div class="footer__col">
+        <p class="footer__col-title">Servicios</p>
+        <a href="/estimulacion-magnetica-transcraneal">TMS</a>
+        <a href="/mapeo-cerebral">Mapeo cerebral</a>
+        <a href="/fotobiomodulacion">Fotobiomodulación</a>
+        <a href="/neurofeedback">Neurofeedback</a>
+        <a href="/pruebas-psicologicas">Pruebas psicológicas</a>
       </div>
-      <div>
-        <p><a href="tel:+522213580031">+52 221 358 0031</a> · <a href="https://wa.me/522213580031" target="_blank" rel="noopener">WhatsApp</a></p>
-        <p><a href="/servicios">Servicios</a> · <a href="/nancy">Dra. Nancy</a> · <a href="/blog">Blog</a> · <a href="/#ubicacion">Ubicación</a></p>
-        <p>Este sitio no atiende emergencias. Ante riesgo inmediato llama al 911.</p>
+
+      <div class="footer__col">
+        <p class="footer__col-title">Condiciones</p>
+        <a href="/tms-depresion">Depresión</a>
+        <a href="/tms-ansiedad">Ansiedad</a>
+        <a href="/tms-tdah">TDAH</a>
+        <a href="/tms-autismo">Autismo</a>
+        <a href="/tms-parkinson">Parkinson</a>
+        <a href="/tms-migrana">Migraña</a>
+        <a href="/tms-insomnio">Insomnio</a>
+        <a href="/condiciones">Ver todas</a>
+      </div>
+
+      <div class="footer__col">
+        <p class="footer__col-title">Contacto</p>
+        <a href="tel:+522213580031">+52 221 358 0031</a>
+        <a href="https://wa.me/522213580031" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="/#ubicacion">CentroMayor, Torre Omega</a>
+        <a href="/#ubicacion">Calz Zavaleta 1108, Puebla</a>
+        <a href="/blog">Blog</a>
+        <p class="footer__emergencia">Este sitio no atiende emergencias. Ante riesgo inmediato llama al 911.</p>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© 2026 NeuroLumens. Todos los derechos reservados.</span>
+      <div class="footer__legal">
+        <a href="#">Aviso de privacidad</a>
+        <a href="#">Términos de uso</a>
       </div>
     </div>
   </footer>
+
+  <!-- ── POWERED BY ────────────────────────────────────────────── -->
+  <div class="powered">
+    <a href="https://innersiah.com" target="_blank" rel="noopener" class="powered__link">
+      <span>Powered by</span>
+      <img src="https://res.cloudinary.com/de2t5oifa/image/upload/q_auto/f_auto/v1779391966/logo_innersiah_ro1d58.svg" alt="Innersiah" />
+    </a>
+  </div>
+
   <script src="/nav.js"></script>
 </body>
 </html>

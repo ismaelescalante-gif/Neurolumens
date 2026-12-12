@@ -220,95 +220,54 @@
       .nav__cta { padding: 9px 12px; font-size: .68rem; letter-spacing: .04em; }
     }
   </style>
+  <link rel="stylesheet" href="/assets/nl.css" />
 </head>
 <body>
 
   <!-- ── NAV ───────────────────────────────────────────────────── -->
-  <nav class="nav" id="nav-universal">
+  <nav class="nav" id="nav-universal" aria-label="Menú principal">
     <div class="nav__inner">
       <a href="/" class="nav__logo">
-        <img
-          src="https://res.cloudinary.com/de2t5oifa/image/upload/q_auto/f_auto/v1780865691/Nombre_png_vdojx4.png"
-          alt="NeuroLumens, ir al inicio"
-          style="height:28px; width:auto; display:block;"
-        />
+        <img src="https://res.cloudinary.com/de2t5oifa/image/upload/q_auto/f_auto/v1780865691/Nombre_png_vdojx4.png" alt="NeuroLumens, ir al inicio" style="height:28px; width:auto; display:block;" />
       </a>
-      <ul class="nav__links">
-        <li><a href="/#que-es">¿Qué es TMS?</a></li>
-        <li><a href="/servicios">Servicios</a></li>
-        <li><a href="/#condiciones">Condiciones</a></li>
+      <a class="nav__cta" href="https://wa.me/522213580031?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20TMS" target="_blank" rel="noopener">Contáctanos</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+      <ul class="nav__links" id="nav-links">
+        <li class="nav__item--sub">
+          <a class="nav__parent" href="/servicios">Servicios</a><button class="nav__caret" type="button" aria-expanded="false" aria-label="Ver servicios">▾</button>
+          <ul class="nav__sub">
+            <li><a href="/estimulacion-magnetica-transcraneal">Estimulación magnética transcraneal (TMS)</a></li>
+            <li><a href="/mapeo-cerebral">Mapeo cerebral</a></li>
+            <li><a href="/fotobiomodulacion">Fotobiomodulación</a></li>
+            <li><a href="/neurofeedback">Neurofeedback</a></li>
+            <li><a href="/pruebas-psicologicas">Pruebas psicológicas</a></li>
+            <li><a class="nav__sub-all" href="/servicios">Ver todos los servicios</a></li>
+          </ul>
+        </li>
+        <li class="nav__item--sub">
+          <a class="nav__parent" href="/condiciones">Condiciones</a><button class="nav__caret" type="button" aria-expanded="false" aria-label="Ver condiciones">▾</button>
+          <ul class="nav__sub">
+            <li><a href="/tms-depresion">TMS para depresión</a></li>
+            <li><a href="/tms-ansiedad">TMS para ansiedad</a></li>
+            <li><a href="/tms-tdah">TMS para TDAH</a></li>
+            <li><a href="/tms-autismo">TMS para autismo</a></li>
+            <li><a href="/tms-parkinson">TMS para parkinson</a></li>
+            <li><a href="/tms-migrana">TMS para migraña</a></li>
+            <li><a href="/tms-insomnio">TMS para insomnio</a></li>
+            <li><a class="nav__sub-all" href="/condiciones">Ver todas las condiciones</a></li>
+          </ul>
+        </li>
         <li><a href="/#quienes-somos">Nosotros</a></li>
-        <li><a href="/#testimonios">Testimonios</a></li>
-        <li><a href="/#faq">FAQ</a></li>
-        <li><a href="/#ubicacion">Ubicación</a></li>
         <li><a href="/nancy">Dra. Nancy</a></li>
+        <li><a href="/#testimonios">Testimonios</a></li>
         <li><a href="/blog">Blog</a></li>
+        <li><a href="/#ubicacion">Ubicación</a></li>
       </ul>
-      <a class="nav__cta" href="https://wa.me/522213580031?text=Hola%2C%20quiero%20agendar%20una%20valoraci%C3%B3n" target="_blank" rel="noopener">
-        Agendar valoración
-      </a>
     </div>
   </nav>
 
   <script src="/nav.js"></script>
 
-  <style>
-    .nav {
-      position: sticky;
-      top: 0;
-      z-index: 900;
-      background: rgba(255,255,255,.96);
-      backdrop-filter: blur(16px);
-      border-bottom: 1px solid #e8e0f0;
-    }
-    .nav__inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 14px 56px;
-      max-width: 1300px;
-      margin: 0 auto;
-      gap: 32px;
-    }
-    .nav__logo { flex-shrink: 0; display: flex; align-items: center; }
-    .nav__links {
-      display: flex;
-      align-items: center;
-      gap: 28px;
-      list-style: none;
-      flex: 1;
-      justify-content: center;
-    }
-    .nav__links a {
-      font-size: .84rem;
-      font-weight: 400;
-      color: #5a4a6a;
-      text-decoration: none;
-      white-space: nowrap;
-      transition: color .2s;
-    }
-    .nav__links a:hover { color: #c4a5ce; }
-    .nav__cta {
-      flex-shrink: 0;
-      background: #c4a5ce;
-      color: #fff;
-      font-size: .82rem;
-      font-weight: 700;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-      text-decoration: none;
-      padding: 11px 24px;
-      border-radius: 4px;
-      white-space: nowrap;
-      transition: background .2s;
-    }
-    .nav__cta:hover { background: #b090bc; }
-
-    @media (max-width: 900px) {
-      .nav__links { display: none; }
-      .nav__inner { padding: 14px 24px; }
-    }
-  </style>
 
   <section class="hero" id="inicio">
     <div class="hero__bg"></div>
@@ -324,13 +283,13 @@
       <div class="hero__ctas">
         <a
           class="hero__btn"
-          href="https://wa.me/522213580031?text=Hola%2C%20quiero%20agendar%20una%20valoraci%C3%B3n"
+          href="https://wa.me/522213580031?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20TMS"
           target="_blank"
           rel="noopener"
         >
-          Agendar valoración
+          Contáctanos
         </a>
-        <a class="hero__btn hero__btn--sec" href="#que-es">Conocer la TMS</a>
+        <a class="hero__btn hero__btn--sec" href="/estimulacion-magnetica-transcraneal">Conocer la TMS</a>
       </div>
     </div>
   </section>
@@ -529,17 +488,18 @@
   <section class="servs" id="servicios">
     <h2 class="servs__title">Nuestros <em>servicios</em></h2>
     <div class="servs__grid">
-      <a class="servs__card" href="/#que-es"><strong>Estimulación magnética transcraneal</strong><span>Pulsos magnéticos dirigidos, sin cirugía ni anestesia.</span></a>
+      <a class="servs__card" href="/estimulacion-magnetica-transcraneal"><strong>Estimulación magnética transcraneal</strong><span>Pulsos magnéticos dirigidos, sin cirugía ni anestesia.</span></a>
       <a class="servs__card" href="/neurofeedback"><strong>Neurofeedback</strong><span>Aprende a regular tu actividad cerebral en tiempo real.</span></a>
       <a class="servs__card" href="/mapeo-cerebral"><strong>Mapeo cerebral</strong><span>Registro de la actividad cerebral para orientar tu tratamiento.</span></a>
       <a class="servs__card" href="/fotobiomodulacion"><strong>Fotobiomodulación</strong><span>Luz roja e infrarroja cercana; alternativa cuando no se puede usar TMS.</span></a>
+      <a class="servs__card" href="/pruebas-psicologicas"><strong>Pruebas psicológicas</strong><span>Evaluación de atención, memoria, ánimo y personalidad.</span></a>
     </div>
   </section>
   <style>
     .servs { background:#fff; padding:72px 72px 40px; text-align:center; }
     .servs__title { font-size:clamp(1.8rem,3vw,2.4rem); font-weight:400; color:#2d2238; margin-bottom:36px; }
     .servs__title em { color:#c4a5ce; }
-    .servs__grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px; max-width:1100px; margin:0 auto; text-align:left; }
+    .servs__grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; max-width:1200px; margin:0 auto; text-align:left; }
     .servs__card { display:block; border:1px solid #eee4f1; border-radius:12px; padding:24px; text-decoration:none; color:#4a3d57; transition:border-color .2s; }
     .servs__card:hover, .servs__card:focus-visible { border-color:#c4a5ce; }
     .servs__card strong { display:block; color:#2d2238; font-size:1.05rem; font-weight:600; margin-bottom:8px; }
@@ -714,21 +674,21 @@
 
     <div class="cond__inner">
       <div class="cond__grid">
-        <div class="cond__card"><span class="cond__dot"></span><div><strong>Depresión</strong><p>Incluso resistente a medicamentos</p></div></div>
-        <div class="cond__card"><span class="cond__dot"></span><div><strong>Ansiedad</strong><p>Trastorno generalizado y ataques de pánico</p></div></div>
-        <div class="cond__card"><span class="cond__dot"></span><div><strong>TDAH</strong><p>Niños y adultos</p></div></div>
-        <div class="cond__card"><span class="cond__dot"></span><div><strong>Autismo</strong><p>Desarrollo del lenguaje y conducta</p></div></div>
-        <div class="cond__card"><span class="cond__dot"></span><div><strong>Parkinson</strong><p>Mejora de funciones motoras</p></div></div>
-        <div class="cond__card"><span class="cond__dot"></span><div><strong>Migraña</strong><p>Reducción de frecuencia e intensidad</p></div></div>
-        <div class="cond__card"><span class="cond__dot"></span><div><strong>Insomnio</strong><p>Regulación de ciclos de sueño</p></div></div>
-        <div class="cond__card"><span class="cond__dot"></span><div><strong>Estrés crónico</strong><p>Regulación del sistema nervioso</p></div></div>
-        <div class="cond__card"><span class="cond__dot"></span><div><strong>Evento vascular cerebral</strong><p>Rehabilitación y recuperación neuronal</p></div></div>
-        <div class="cond__card"><span class="cond__dot"></span><div><strong>Tinnitus</strong><p>Reducción del zumbido de oídos</p></div></div>
-        <div class="cond__card"><span class="cond__dot"></span><div><strong>Fibromialgia</strong><p>Manejo del dolor crónico</p></div></div>
-        <div class="cond__card"><span class="cond__dot"></span><div><strong>Depresión posparto</strong><p>Valoración durante el posparto</p></div></div>
-        <div class="cond__card"><span class="cond__dot"></span><div><strong>Síndrome de Tourette</strong><p>Control de tics y conducta</p></div></div>
-        <div class="cond__card"><span class="cond__dot"></span><div><strong>T. conducta alimentaria</strong><p>Apoyo en recuperación nutricional</p></div></div>
-        <div class="cond__card"><span class="cond__dot"></span><div><strong>Deterioro cognitivo</strong><p>Estimulación de memoria y atención</p></div></div>
+        <a class="cond__card" href="/tms-depresion"><span class="cond__dot"></span><div><strong>Depresión</strong><p>Incluso resistente a medicamentos</p></div></a>
+        <a class="cond__card" href="/tms-ansiedad"><span class="cond__dot"></span><div><strong>Ansiedad</strong><p>Trastorno generalizado y ataques de pánico</p></div></a>
+        <a class="cond__card" href="/tms-tdah"><span class="cond__dot"></span><div><strong>TDAH</strong><p>Niños y adultos</p></div></a>
+        <a class="cond__card" href="/tms-autismo"><span class="cond__dot"></span><div><strong>Autismo</strong><p>Desarrollo del lenguaje y conducta</p></div></a>
+        <a class="cond__card" href="/tms-parkinson"><span class="cond__dot"></span><div><strong>Parkinson</strong><p>Mejora de funciones motoras</p></div></a>
+        <a class="cond__card" href="/tms-migrana"><span class="cond__dot"></span><div><strong>Migraña</strong><p>Reducción de frecuencia e intensidad</p></div></a>
+        <a class="cond__card" href="/tms-insomnio"><span class="cond__dot"></span><div><strong>Insomnio</strong><p>Regulación de ciclos de sueño</p></div></a>
+        <a class="cond__card" href="/tms-estres-cronico"><span class="cond__dot"></span><div><strong>Estrés crónico</strong><p>Regulación del sistema nervioso</p></div></a>
+        <a class="cond__card" href="/tms-evento-vascular-cerebral"><span class="cond__dot"></span><div><strong>Evento vascular cerebral</strong><p>Rehabilitación y recuperación neuronal</p></div></a>
+        <a class="cond__card" href="/tms-tinnitus"><span class="cond__dot"></span><div><strong>Tinnitus</strong><p>Reducción del zumbido de oídos</p></div></a>
+        <a class="cond__card" href="/tms-fibromialgia"><span class="cond__dot"></span><div><strong>Fibromialgia</strong><p>Manejo del dolor crónico</p></div></a>
+        <a class="cond__card" href="/tms-depresion-posparto"><span class="cond__dot"></span><div><strong>Depresión posparto</strong><p>Valoración durante el posparto</p></div></a>
+        <a class="cond__card" href="/tms-sindrome-de-tourette"><span class="cond__dot"></span><div><strong>Síndrome de Tourette</strong><p>Control de tics y conducta</p></div></a>
+        <a class="cond__card" href="/tms-trastornos-conducta-alimentaria"><span class="cond__dot"></span><div><strong>T. conducta alimentaria</strong><p>Apoyo en recuperación nutricional</p></div></a>
+        <a class="cond__card" href="/tms-deterioro-cognitivo"><span class="cond__dot"></span><div><strong>Deterioro cognitivo</strong><p>Estimulación de memoria y atención</p></div></a>
 
         <!-- Botón al final de la grid -->
         <div class="cond__btn-wrap">
@@ -815,6 +775,7 @@
       transition: border-color .2s;
     }
     .cond__card:hover { border-color: #c4a5ce; }
+    a.cond__card { text-decoration: none; color: inherit; }
 
     .cond__dot {
       width: 10px;
@@ -1797,13 +1758,8 @@
   <!-- ── FOOTER ────────────────────────────────────────────────── -->
   <footer class="footer">
     <div class="footer__inner">
-
       <div class="footer__brand">
-        <img
-          src="https://res.cloudinary.com/de2t5oifa/image/upload/q_auto/f_auto/v1780865691/Nombre_png_vdojx4.png"
-          alt="NeuroLumens"
-          style="height:32px; width:auto; display:block; margin-bottom:20px;"
-        />
+        <img src="https://res.cloudinary.com/de2t5oifa/image/upload/q_auto/f_auto/v1780865691/Nombre_png_vdojx4.png" alt="NeuroLumens" style="height:32px; width:auto; display:block; margin-bottom:20px;" />
         <p class="footer__desc">Centro especializado en Estimulación Magnética Transcraneal (TMS) en Puebla, México. Valoración individual y acompañamiento clínico en neuromodulación.</p>
         <div class="footer__social">
           <a href="https://www.instagram.com/neurolumens" target="_blank" rel="noopener" aria-label="Instagram">
@@ -1817,39 +1773,34 @@
 
       <div class="footer__col">
         <p class="footer__col-title">Servicios</p>
-        <a href="/servicios">Todos los servicios</a>
-        <a href="/neurofeedback">Neurofeedback</a>
+        <a href="/estimulacion-magnetica-transcraneal">TMS</a>
         <a href="/mapeo-cerebral">Mapeo cerebral</a>
         <a href="/fotobiomodulacion">Fotobiomodulación</a>
+        <a href="/neurofeedback">Neurofeedback</a>
+        <a href="/pruebas-psicologicas">Pruebas psicológicas</a>
       </div>
 
       <div class="footer__col">
-        <p class="footer__col-title">Condiciones clínicas</p>
-        <a href="#condiciones">Depresión y Ansiedad</a>
-        <a href="#condiciones">TDAH</a>
-        <a href="#condiciones">Autismo</a>
-        <a href="#condiciones">Parkinson</a>
-        <a href="#condiciones">Migraña e Insomnio</a>
-        <a href="#condiciones">Ver todas las condiciones</a>
-      </div>
-
-      <div class="footer__col">
-        <p class="footer__col-title">Blog</p>
-        <a href="/blog">Todos los artículos</a>
-        <a href="/blog">TMS</a>
-        <a href="/blog">Salud mental</a>
-        <a href="/blog">Neurociencias</a>
+        <p class="footer__col-title">Condiciones</p>
+        <a href="/tms-depresion">Depresión</a>
+        <a href="/tms-ansiedad">Ansiedad</a>
+        <a href="/tms-tdah">TDAH</a>
+        <a href="/tms-autismo">Autismo</a>
+        <a href="/tms-parkinson">Parkinson</a>
+        <a href="/tms-migrana">Migraña</a>
+        <a href="/tms-insomnio">Insomnio</a>
+        <a href="/condiciones">Ver todas</a>
       </div>
 
       <div class="footer__col">
         <p class="footer__col-title">Contacto</p>
         <a href="tel:+522213580031">+52 221 358 0031</a>
         <a href="https://wa.me/522213580031" target="_blank" rel="noopener">WhatsApp</a>
-        <a href="#ubicacion">CentroMayor, Torre Omega</a>
-        <a href="#ubicacion">Calz Zavaleta 1108, Puebla</a>
+        <a href="/#ubicacion">CentroMayor, Torre Omega</a>
+        <a href="/#ubicacion">Calz Zavaleta 1108, Puebla</a>
+        <a href="/blog">Blog</a>
         <p class="footer__emergencia">Este sitio no atiende emergencias. Ante riesgo inmediato llama al 911.</p>
       </div>
-
     </div>
 
     <div class="footer__bottom">
@@ -1861,99 +1812,14 @@
     </div>
   </footer>
 
-  <style>
-    /* ── FOOTER ──────────────────────────────── */
-    .footer {
-      background: #1e1728;
-      color: rgba(255,255,255,.55);
-      padding: 64px 72px 32px;
-    }
+  <!-- ── POWERED BY ────────────────────────────────────────────── -->
+  <div class="powered">
+    <a href="https://innersiah.com" target="_blank" rel="noopener" class="powered__link">
+      <span>Powered by</span>
+      <img src="https://res.cloudinary.com/de2t5oifa/image/upload/q_auto/f_auto/v1779391966/logo_innersiah_ro1d58.svg" alt="Innersiah" />
+    </a>
+  </div>
 
-    .footer__inner {
-      display: grid;
-      grid-template-columns: 2fr 1fr 1fr;
-      gap: 64px;
-      max-width: 1100px;
-      margin: 0 auto 48px;
-    }
-
-    .footer__desc {
-      font-size: .85rem;
-      font-weight: 300;
-      line-height: 1.75;
-      margin-bottom: 24px;
-      max-width: 340px;
-    }
-
-    .footer__social {
-      display: flex;
-      gap: 12px;
-    }
-    .footer__social a {
-      width: 38px;
-      height: 38px;
-      border-radius: 50%;
-      border: 1px solid rgba(255,255,255,.15);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: rgba(255,255,255,.55);
-      transition: all .2s;
-    }
-    .footer__social a:hover {
-      border-color: #c4a5ce;
-      color: #c4a5ce;
-    }
-
-    .footer__col {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-    .footer__col-title {
-      font-size: .75rem;
-      font-weight: 600;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-      color: rgba(255,255,255,.35);
-      margin-bottom: 4px;
-    }
-    .footer__col a {
-      font-size: .87rem;
-      color: rgba(255,255,255,.55);
-      text-decoration: none;
-      font-weight: 300;
-      transition: color .2s;
-    }
-    .footer__col a:hover { color: #c4a5ce; }
-
-    .footer__bottom {
-      border-top: 1px solid rgba(255,255,255,.08);
-      padding-top: 24px;
-      max-width: 1100px;
-      margin: 0 auto;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: .8rem;
-    }
-    .footer__legal {
-      display: flex;
-      gap: 24px;
-    }
-    .footer__legal a {
-      color: rgba(255,255,255,.55);
-      text-decoration: none;
-      transition: color .2s;
-    }
-    .footer__legal a:hover { color: #c4a5ce; }
-
-    @media (max-width: 768px) {
-      .footer { padding: 48px 24px 28px; }
-      .footer__inner { grid-template-columns: 1fr; gap: 36px; }
-      .footer__bottom { flex-direction: column; gap: 12px; text-align: center; }
-    }
-  </style>
 
   <!-- ── POWERED BY ────────────────────────────────────────────── -->
   <div class="powered">
@@ -1963,35 +1829,6 @@
     </a>
   </div>
 
-  <style>
-    .powered {
-      background: #16111f;
-      padding: 14px 0;
-      text-align: center;
-      border-top: 1px solid rgba(255,255,255,.05);
-    }
-    .powered__link {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      text-decoration: none;
-      opacity: .45;
-      transition: opacity .2s;
-    }
-    .powered__link:hover { opacity: .8; }
-    .powered__link span {
-      font-size: .72rem;
-      color: rgba(255,255,255,.7);
-      letter-spacing: .06em;
-      font-family: 'DM Sans', sans-serif;
-    }
-    .powered__link img {
-      height: 18px;
-      width: auto;
-      display: block;
-      filter: brightness(0) invert(1);
-    }
-  </style>
 
 </body>
 </html>
