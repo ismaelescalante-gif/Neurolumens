@@ -119,7 +119,7 @@
 .split__img--contain img { object-fit: contain; border-radius: 0; }
 .quote { border-left: 3px solid #c4a5ce; margin: 24px 0 0; padding: 14px 20px; background: rgba(196,165,206,.08); font-size: .9rem; font-style: italic; color: #5a4a6a; line-height: 1.75; }
 
-.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
 .card { background: #fff; border: 1px solid #e8e0f0; border-radius: 12px; padding: 22px 20px; display: flex; gap: 12px; align-items: flex-start; text-decoration: none; transition: border-color .2s, transform .2s; }
 a.card:hover, a.card:focus-visible { border-color: #c4a5ce; transform: translateY(-2px); }
 .card__dot { width: 10px; height: 10px; border-radius: 50%; background: #c4a5ce; flex-shrink: 0; margin-top: 6px; }
